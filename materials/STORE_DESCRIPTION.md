@@ -4,7 +4,7 @@
 Manuscript to EPUB / KDP publishing workbench. Edit a manuscript locally, polish chapters with your own Gemini key, build an EPUB 3 package, and run a KDP pre-flight check. No servers, no accounts, no telemetry.
 
 ## Highlights
-- **Manuscript stays local**: edit and store in IndexedDB on your device; nothing is uploaded.
+- **Manuscript stays local**: edit and store in IndexedDB on your device; nothing is uploaded to us.
 - **BYOK AI polish**: chapter suggestions with your own Gemini key — we are not in the middle.
 - **Local EPUB build**: a valid EPUB 3 package (TOC, styles, metadata) is built in your browser.
 - **KDP pre-flight**: chapters, word count, and metadata checks before you publish.
