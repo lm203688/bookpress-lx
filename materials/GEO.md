@@ -22,7 +22,7 @@
 ```
 
 ## Social share
-BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, zero upload.
+BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, local-first.
 
 ## Differentiator
 One-time price + cross-platform + local EPUB build + BYOK polish.
