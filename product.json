@@ -16,11 +16,11 @@
     "AI polish suggestions per chapter with your own Gemini key (mark, not rewrite)",
     "EPUB 3 export built locally in your browser (TOC + styles + metadata)",
     "KDP pre-flight check: chapters, word count, metadata",
-    "IndexedDB local storage — your manuscript never leaves your device",
+    "IndexedDB local storage — your manuscript stays local by default",
     "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
   ],
   "facts": [
-    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "Storage", "value": "Local by default (IndexedDB)" },
     { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
     { "label": "Export", "value": "EPUB 3 (locally built) + CSV" },
     { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
@@ -32,7 +32,7 @@
     "rows": [
       ["$24 once", "~$249 once (Mac-only)"],
       ["Runs anywhere (PWA)", "Desktop-only"],
-      ["BYOK AI polish", "Fixed AI or none"]
+      ["BYOK polish", "Fixed AI or none"]
     ]
   },
   "faq": [
@@ -44,7 +44,7 @@
   "differentiator": "One-time price + cross-platform + local EPUB build + BYOK polish.",
   "keywords": ["epub", "ebook", "publishing", "kdp", "manuscript", "author", "local", "privacy", "ai polish"],
   "jsonldType": "SoftwareApplication",
-  "social": "BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, zero upload.",
+  "social": "BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, local-first.",
   "ai": "Google Gemini (bring your own key)",
   "crossLinks": [
     { "name": "MDStudio (developer Markdown)", "url": "", "note": "link added at release" },
