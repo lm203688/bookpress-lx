@@ -1,0 +1,53 @@
+{
+  "name": "BookPress",
+  "shortName": "BookPress",
+  "tagline": "Manuscript to EPUB / KDP publishing workbench",
+  "description": "Edit a manuscript locally, polish chapters with your own Gemini key, build an EPUB 3 package, and run a KDP pre-flight check. No servers, no accounts, no telemetry.",
+  "theme": "#7c3aed",
+  "category": "Productivity",
+  "price": "24",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual editing + EPUB export (up to 1/month) + AI polish (up to 20/month)", "aiLimit": "up to 20 AI polish requests per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
+  "features": [
+    "Edit a manuscript locally: title, author, chapters in Markdown/plain text",
+    "AI polish suggestions per chapter with your own Gemini key (mark, not rewrite)",
+    "EPUB 3 export built locally in your browser (TOC + styles + metadata)",
+    "KDP pre-flight check: chapters, word count, metadata",
+    "IndexedDB local storage — your manuscript never leaves your device",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Export", "value": "EPUB 3 (locally built) + CSV" },
+    { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "BookPress vs dedicated ebook tools",
+    "headers": ["BookPress", "Dedicated ebook tools"],
+    "rows": [
+      ["$24 once", "~$249 once (Mac-only)"],
+      ["Runs anywhere (PWA)", "Desktop-only"],
+      ["BYOK AI polish", "Fixed AI or none"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my manuscript stored?", "a": "On your device in IndexedDB. Nothing is uploaded." },
+    { "q": "Does it use AI?", "a": "Yes — chapter polish suggestions with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "Does it make a real EPUB?", "a": "Yes — a valid EPUB 3 package (TOC, styles, metadata) is built locally in your browser and downloadable." },
+    { "q": "What does Pro cost?", "a": "$24 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + cross-platform + local EPUB build + BYOK polish.",
+  "keywords": ["epub", "ebook", "publishing", "kdp", "manuscript", "author", "local", "privacy", "ai polish"],
+  "jsonldType": "SoftwareApplication",
+  "social": "BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "MDStudio (developer Markdown)", "url": "", "note": "link added at release" },
+    { "name": "Self-publishing template (Notion)", "url": "", "note": "link added at release" }
+  ]
+}
