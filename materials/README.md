@@ -6,7 +6,7 @@ Edit a manuscript locally, polish chapters with your own Gemini key, build an EP
 - AI polish suggestions per chapter with your own Gemini key (mark, not rewrite)
 - EPUB 3 export built locally in your browser (TOC + styles + metadata)
 - KDP pre-flight check: chapters, word count, metadata
-- IndexedDB local storage — your manuscript never leaves your device
+- IndexedDB local storage — your manuscript stays local by default
 - Installable PWA (Windows, macOS, Linux, Android, iOS browsers)
 ## Privacy
 All data stays on your device. No servers, no accounts, no telemetry. AI features use your own key (Google Gemini (bring your own key)): requests go directly from your browser to the provider you configure. We are not in the middle.
