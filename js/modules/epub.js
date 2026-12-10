@@ -215,7 +215,7 @@ export function buildEpub(meta, chapters) {
   files.push({
     name: 'OEBPS/content.opf',
     data: strToU8('<?xml version="1.0" encoding="UTF-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid">' +
-      '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">' +
+      '<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">' +
       '<dc:identifier id="uid">' + escXml(id) + '</dc:identifier>' +
       '<dc:title>' + escXml(meta.title || '') + '</dc:title>' +
       (meta.author ? '<dc:creator>' + escXml(meta.author) + '</dc:creator>' : '') +
