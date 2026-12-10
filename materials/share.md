@@ -1,7 +1,7 @@
 # BookPress — Social share & comparison
 
 ## Share line
-BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, zero upload.
+BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, local-first.
 
 ## BookPress vs dedicated ebook tools
 
@@ -12,7 +12,7 @@ BookPress: manuscript to EPUB/KDP publishing workbench, $24 once, zero upload.
 | AI polish | BYOK | Fixed AI or none |
 
 ## Facts
-- Storage: 100% on-device (IndexedDB), zero upload
+- Storage: Local by default (IndexedDB)
 - AI: Bring-your-own-key Gemini — we are not in the middle
 - Export: EPUB 3 (locally built) + CSV
 - Price: $24 one-time (Pro); Free tier with soft monthly limits
