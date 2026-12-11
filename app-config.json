@@ -1,6 +1,15 @@
 {
   "name": "BookPress",
-  "modules": ["db", "stats", "csv-export", "gemini-extract", "settings", "limit", "book"],
+  "modules": [
+    "pro",
+    "db",
+    "stats",
+    "csv-export",
+    "gemini-extract",
+    "settings",
+    "limit",
+    "book"
+  ],
   "primaryTab": "book",
   "modulesCfg": {
     "db": {
@@ -12,7 +21,10 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "createdAt", "keyPath": "createdAt" }
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
           ]
         }
       ]
@@ -20,12 +32,31 @@
     "stats": {
       "source": "manuscripts",
       "metrics": [
-        { "key": "count", "label": "Manuscripts", "op": "count" }
+        {
+          "key": "count",
+          "label": "Manuscripts",
+          "op": "count"
+        }
       ],
-      "table": { "title": "By language", "columns": ["Language", "Count"], "rows": "cat", "groupBy": "language", "sumField": "id" }
+      "table": {
+        "title": "By language",
+        "columns": [
+          "Language",
+          "Count"
+        ],
+        "rows": "cat",
+        "groupBy": "language",
+        "sumField": "id"
+      }
     },
     "csv-export": {
-      "columns": ["title", "author", "language", "words", "createdAt"],
+      "columns": [
+        "title",
+        "author",
+        "language",
+        "words",
+        "createdAt"
+      ],
       "source": "manuscripts",
       "fileName": "bookpress-manuscripts.csv",
       "jsonFileName": "bookpress-manuscripts.json"
@@ -33,12 +64,27 @@
     "settings": {
       "storageKey": "bookpress_ai_key",
       "providers": [
-        { "id": "gemini", "label": "Gemini", "supported": true },
-        { "id": "openai", "label": "OpenAI", "supported": false },
-        { "id": "anthropic", "label": "Anthropic", "supported": false }
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
       ]
     },
-    "limit": { "prefix": "bookpress_ai_", "max": 20 }
+    "limit": {
+      "prefix": "bookpress_ai_",
+      "max": 20
+    }
   },
   "ai": {
     "prompt": "You are a JSON-returning assistant. Follow the instruction and respond with JSON only.",
@@ -55,5 +101,8 @@
     "name": "BookPress",
     "body": "<p>BookPress is a local publishing workbench for independent authors. Edit a manuscript (chapters in Markdown/plain text), get AI polish suggestions with your own key (mark, not rewrite), build a valid EPUB 3 package locally, and run a KDP pre-flight check. No servers, no accounts, no telemetry — your manuscript stays on your device.</p><h3>AI</h3><p>Chapter polish uses a bring-your-own-key model: requests go directly from your browser to Gemini. We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan allows manual editing + 1 EPUB export and up to 20 AI polish requests per month (soft limit). Pro removes the limits.</p><h3>Expectation</h3><p>BookPress targets \"publishing-ready and fast\", not premium typesetting. Cover design is a spec output; use your own tool for artwork.</p>"
   },
-  "vendorFsrs": false
+  "vendorFsrs": false,
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9h8nk7n5ger91rsmxb59jpn",
+  "proKey": "bookpress",
+  "proPrice": "$24"
 }
