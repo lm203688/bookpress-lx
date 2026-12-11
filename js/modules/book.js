@@ -48,8 +48,8 @@ export function makeBook(config, ctx) {
 
   async function polish(opts) {
     opts = opts || {};
-    if (!aiLimit.canUse()) {
-      return { ok: false, error: 'AI polish limit reached for this month (up to ' + aiLimit.max + '). Pro removes the limit — coming soon.' };
+    if (!ctx.pro.isPro() && !aiLimit.canUse()) {
+      return { ok: false, error: 'AI polish limit reached for this month (up to ' + aiLimit.max + '). Pro removes the limit.' };
     }
     const ch = (current.chapters || [])[activeChapter] || { title: '', body: '' };
     if (opts.mock) {
@@ -88,8 +88,8 @@ export function makeBook(config, ctx) {
   }
 
   async function exportEpub() {
-    if (!exportLimit.canUse()) {
-      return { ok: false, error: 'EPUB export limit reached for this month (up to ' + exportLimit.max + '). Pro removes the limit — coming soon.' };
+    if (!ctx.pro.isPro() && !exportLimit.canUse()) {
+      return { ok: false, error: 'EPUB export limit reached for this month (up to ' + exportLimit.max + '). Pro removes the limit.' };
     }
     if (!current.title) return { ok: false, error: 'Set a title first.' };
     if (!(current.chapters || []).length) return { ok: false, error: 'Add at least one chapter first.' };
@@ -111,7 +111,7 @@ export function makeBook(config, ctx) {
       '<div class="panel narrow">' +
         '<h2>Manuscript</h2>' +
         '<div class="row between"><p class="muted small" data-x="limits"></p>' +
-        '<button class="ghost" data-x="upgrade" disabled title="Paddle checkout is configured at release">Upgrade to Pro ($24) — coming soon</button></div>' +
+        '<button class="ghost" data-x="upgrade">Upgrade to Pro ($24)</button></div>' +
       '</div>' +
       '<div class="panel narrow add-form">' +
         '<h3>Book</h3>' +
@@ -146,6 +146,8 @@ export function makeBook(config, ctx) {
       '<div class="panel narrow"><h3>Saved manuscripts</h3><div data-x="list"></div></div>';
 
     const q = (x) => el.querySelector('[data-x="' + x + '"]');
+    const upgradeBtn = el.querySelector('[data-x="upgrade"]');
+    if (upgradeBtn) upgradeBtn.addEventListener('click', () => ctx.pro && ctx.pro.openCheckout());
     const renderLimits = () => {
       q('limits').textContent = 'Free limits this month — EPUB export: ' + exportLimit.remaining() + '/' + exportLimit.max +
         ' · AI polish: ' + aiLimit.remaining() + '/' + aiLimit.max + '.';
